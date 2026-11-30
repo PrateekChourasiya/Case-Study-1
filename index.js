@@ -60,4 +60,8 @@ async function initializeConnection() {
     }
 }
 
-initializeConnection();
+if (require.main === module) {
+    initializeConnection();
+}
+
+module.exports = app;
